@@ -1,2 +1,7 @@
 /.claude
 /.playwright-mcp
+/_site
+/.jekyll-cache
+/.jekyll-metadata
+/vendor
+/_drafts

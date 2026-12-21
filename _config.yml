@@ -1,0 +1,32 @@
+title: Erwin Ried
+tagline: Civil Computer Engineer
+description: Civil Computer Engineer. Born in Chile. Living in Norway.
+author: Erwin Ried
+url: https://ried.no
+lang: en
+timezone: Europe/Oslo
+
+permalink: /blog/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  path: feed.xml
+
+twitter:
+  username: eried
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

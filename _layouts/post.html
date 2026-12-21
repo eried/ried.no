@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<main>
+  <a class="back" href="{{ '/' | relative_url }}">{% include icons/arrow.svg %}Home</a>
+  <article class="t post">
+    <time class="chip" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %b %Y" }}</time>
+    <h1>{{ page.title | escape }}</h1>
+    <div class="content">
+      {{ content }}
+    </div>
+  </article>
+  {% if page.previous or page.next %}
+  <nav class="pn" aria-label="More posts">
+    {% if page.next %}<a class="t" href="{{ page.next.url | relative_url }}"><small>Newer</small><b>{{ page.next.title | escape }}</b></a>{% endif %}
+    {% if page.previous %}<a class="t" href="{{ page.previous.url | relative_url }}"><small>Older</small><b>{{ page.previous.title | escape }}</b></a>{% endif %}
+  </nav>
+  {% endif %}
+</main>

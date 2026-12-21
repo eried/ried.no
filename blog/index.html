@@ -1,0 +1,18 @@
+---
+layout: default
+title: Blog
+---
+<main>
+  <a class="back" href="{{ '/' | relative_url }}">{% include icons/arrow.svg %}Home</a>
+  <h1 class="page-title">Blog</h1>
+  <div class="list">
+    {% for post in site.posts %}
+    <a class="t entry" href="{{ post.url | relative_url }}">
+      <time class="chip" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+      <h2>{{ post.title | escape }}</h2>
+      <p>{{ post.description | default: post.excerpt | strip_html | strip | truncatewords: 30 }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  <p class="old">Archive blogs: {% for link in site.data.links.older %}<a href="{{ link.url }}" rel="noopener">{{ link.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+</main>

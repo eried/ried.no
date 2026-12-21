@@ -1,0 +1,67 @@
+# The order here is the order on the page. The first link gets the biggest tile.
+main:
+  - name: GitHub
+    note: All the code
+    url: https://github.com/eried
+    icon: github
+    color: "#b9a3ff"
+  - name: EUC Planet
+    note: Electric unicycle app
+    url: https://eucplanet.ried.no/
+    icon: planet
+    color: "#5fd9cf"
+  - name: MakerWorld
+    note: 3D prints
+    url: https://makerworld.com/en/@eried
+    icon: cube
+    color: "#6ab7ff"
+  - name: TikTok
+    note: Short videos
+    url: https://www.tiktok.com/@erwinried
+    icon: tiktok
+    color: "#ff8fb8"
+  - name: Arduboy
+    note: Game collection
+    url: https://arduboy.ried.cl/
+    icon: gamepad
+    color: "#5ee6a8"
+  - name: HPCalc.org
+    note: HP calculator apps
+    url: https://www.hpcalc.org/authors/1935
+    icon: calculator
+    color: "#ffd23f"
+  - name: Mayhem
+    note: HackRF PortaPack firmware
+    url: https://github.com/eried/portapack-mayhem
+    icon: cpu
+    color: "#ff7a66"
+  - name: Flipper Zero
+    note: Hats and add-ons
+    url: https://flipper.ried.cl/
+    icon: wifi
+    color: "#ff9d3d"
+
+# Shown as small icons.
+rest:
+  - name: YouTube
+    url: https://www.youtube.com/user/eried
+    icon: youtube
+  - name: Instagram
+    url: https://www.instagram.com/erwinriedr/
+    icon: instagram
+  - name: X
+    url: https://x.com/eried
+    icon: x
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/eried/
+    icon: linkedin
+  - name: Facebook
+    url: https://www.facebook.com/erwinried
+    icon: facebook
+
+# The old Tumblr blogs, shown as "Archive blogs".
+older:
+  - name: English
+    url: https://erwin.ried.cl
+  - name: Spanish
+    url: https://erwinried.tumblr.com
