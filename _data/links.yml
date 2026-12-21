@@ -41,6 +41,27 @@ main:
     icon: wifi
     color: "#ff9d3d"
 
+# Apps. The name opens the app's page, the icons open the stores.
+# apple and android are optional.
+apps:
+  - name: Where Is Kenny
+    note: Find the Kenny statue in Tromsø
+    url: https://play.google.com/store/apps/details?id=com.eried.whereiskenny
+    android: https://play.google.com/store/apps/details?id=com.eried.whereiskenny
+  - name: EUC Planet
+    note: Electric unicycle riding app
+    url: https://eucplanet.ried.no/
+    apple: https://testflight.apple.com/join/8VrhGCrm
+    android: https://play.google.com/store/apps/details?id=com.eried.eucplanet
+  - name: S3XY CAN View
+    note: Live Tesla CAN bus dashboard
+    url: https://ried.cl/apps/s3xy-obd/
+    android: https://play.google.com/store/apps/details?id=com.eried.candashboard
+  - name: S3XY CAN Hunt
+    note: Find unknown CAN signals
+    url: https://ried.cl/apps/s3xy-obd/
+    android: https://play.google.com/store/apps/details?id=com.eried.candiscover
+
 # Shown as small icons.
 rest:
   - name: YouTube

@@ -1,5 +1,7 @@
 title: Erwin Ried
 tagline: Civil Computer Engineer
+# Shown in the home page title, so searches for the handles find the site.
+handles: "@eried | @erwinried | @erwinriedr"
 description: Civil Computer Engineer. Born in Chile. Living in Norway.
 author: Erwin Ried
 url: https://ried.no

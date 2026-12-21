@@ -23,6 +23,17 @@ home: true
   </a>
   {% endfor %}
 
+  <section class="t w2 apps">
+    <h2>Apps</h2>
+    {% for app in site.data.links.apps %}
+    <div class="app">
+      <a class="nm" href="{{ app.url }}"><b>{{ app.name }}</b><small>{{ app.note }}</small></a>
+      {% if app.apple %}<a class="st" href="{{ app.apple }}" rel="noopener" title="iPhone" aria-label="{{ app.name }} for iPhone">{% include icons/apple.svg %}</a>{% endif %}
+      {% if app.android %}<a class="st" href="{{ app.android }}" rel="noopener" title="Android" aria-label="{{ app.name }} for Android">{% include icons/android.svg %}</a>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+
   <nav class="t w2 rest" aria-label="Also on">
     <span>Also on</span>
     {% for link in site.data.links.rest %}
