@@ -131,6 +131,7 @@ a.t:hover { transform: translateY(-3px); }
 .back svg { transform: rotate(180deg); }
 .post { padding: 20px 18px; }
 .post h1 { font-weight: 800; font-size: 34px; line-height: 1; letter-spacing: -.03em; margin: 12px 0 18px; }
+.comments { margin-top: 10px; }
 .pn { display: grid; gap: 10px; margin-top: 10px; }
 .pn small { display: block; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
 .pn b { font-weight: 800; font-size: 19px; line-height: 1.15; letter-spacing: -.02em; }
@@ -181,6 +182,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
   .p.wide b { font-size: 26px; }
   .post { padding: 32px; }
   .post h1 { font-size: 46px; }
+  .comments { margin-top: 16px; padding: 24px 32px; }
   .pn { grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
 }
 
