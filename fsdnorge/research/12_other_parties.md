@@ -1,6 +1,8 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # 12. Høyre, KrF, Venstre, Sp, SV, Rødt, MDG and small parties
 
-Checked 2026-12-23. Period: January 2022 to 2026-12-23. Rating scale and rules: see BRIEF.md. Data: `data/r2/others.json` (79 finds).
+Checked 2026-12-23. Period: January 2022 to 2026-12-23. Data: `data/r2/others.json` (79 finds).
 
 ## Main points
 
@@ -18,14 +20,13 @@ Checked 2026-12-23. Period: January 2022 to 2026-12-23. Rating scale and rules: 
 | 2026-12-18 | Kristiansen, MP | Asks the state to approve. Paywalled, only lead read | [Finansavisen](https://www.finansavisen.no/motor/2026/12/18/8404672/krf-politiker-ber-staten-godkjenne-teslas-selvkjoring) |
 | 2026-12-19 | Kristiansen, MP | Follow the EU and approve, safety first. Known | [Adressa/NTB](https://www.adressa.no/nyheter/innenriks/i/AR3J25/krf-politiker-ber-norge-foelge-eu-og-godkjenne-teslas-selvkjoering) |
 
-- Kristiansen owns a 2022 Model Y without the needed computer. Say this if the videos use the quote.
 - No support or criticism found from Dag-Inge Ulstein, the KrF group or krf.no. So this is the view of the KrF transport spokesperson, not a party resolution.
 - Kristiansen's Facebook page opens, but the posts are not visible without login. The KrF page showed only a Christmas post.
 
 ## Høyre and Tesla FSD
 
 - The 2022 proposal (Dok. 8:273 S, 2022-06-17) came from Helleland, Eskeland, Larsen, Orten, Harberg, Stokkebø and Bruflot.
-- Vote 2022-11-29: points I to III unanimous. Point IV, rule changes, 53 to 46 with Ap and Sp against.
+- Vote 2022-11-29: points I to III unanimous. Point IV, asking the government to assess rule changes, 53 to 46 with Ap and Sp against.
 - The government has listed the decisions as closed. In 2024 Høyre said they were not followed up well enough. [Case](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=89815)
 - Tesla FSD itself: nothing found. Closest is Linnestad on driver assistance, 2026-08-12, without naming Tesla.
 
@@ -68,14 +69,13 @@ Metro, not cars: in Dagsavisen 2022-02-11 Anne Haabeth Rygg (H) wanted a driverl
 
 - **Rødt:** Mari Rise Knutsen, 2025-11-11, calls the Ruter pilot a play project, near 50,000 kroner a trip. Siavash Mobasheri and Linda Amundsen, January 2023, wanted the money used on normal public transport. All Oslo, all known from round 1.
 - **SV:** no named critic found. The Oslo programme wants strict limits. The other way: Fagerås spoke for in the Storting on 2022-11-29.
-- **MDG:** the Oslo draft for 2027-2031 has a strict option and a no option. The other way: Stav defended the pilot on 2023-01-11.
+- **MDG:** the Oslo draft for 2027-2031 first had a strict option and a no option. The final proposal of 2026-12-19 dropped both and asks for local power to regulate and limit. The other way: Stav defended the pilot on 2023-01-11.
 - Their reasons are money, public transport and fewer cars. Nobody found argues from Tesla FSD or accident numbers.
 
 ## Tesla and Musk (never a view on FSD)
 
 | Name | Party and role | Date | What | Source |
 |---|---|---|---|---|
-| Lene Westgaard-Halle | H, MP then | 2025-01-24 | Happy with the car since 2013, next one is not a Tesla because of Musk | [Nettavisen](https://www.nettavisen.no/okonomi/hoyre-politiker-dropper-teslaen-vil-ikke-stotte-musk/s/5-95-2248617) |
 | Arild Hermstad | MDG, leader | 2024-06-18 to 2025-03-04 | Oil fund out of Tesla, later: use the shares to replace Musk. Also credits Tesla for the electric car shift | [Nettavisen](https://www.nettavisen.no/okonomi/mdg-vil-at-oljefondet-skal-trekke-seg-ut-av-tesla/s/5-95-1878294), [Børsen](https://borsen.dagbladet.no/nyheter/ber-tangen-sparke-musk/82772836) |
 | Rasmus Hansson | MDG, MP | 2025-01-21, 02-05, 02-10 | Oil fund out of Musk's companies | [E24](https://e24.no/internasjonal-oekonomi/i/qPxeKz/mdg-vil-ha-oljefondet-ut-av-temu-og-tesla) |
 | Sigrid Zurbuchen Heiberg | MDG, MP | 2025-02-14 | Asked about public buying of Teslas. Known | [Question 100572](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100572) |
@@ -84,11 +84,10 @@ Metro, not cars: in Dagsavisen 2022-02-11 Anne Haabeth Rygg (H) wanted a driverl
 | Mímir Kristjánsson | R, MP | 2023-12-08 to 2025-02-20 | No meetings with Tesla's lobbyist, oil fund out of Tesla | [FriFagbevegelse](https://www.frifagbevegelse.no/nyheter/rodt-oppfordrer-stortinget-til-a-boikotte-tesla-lobbyist/484849) |
 | Geir Jørgensen | R, MP | 2025-01-31 | Asked why the Cybertruck is allowed. Vehicle safety, not FSD. Known | [Question 100297](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100297) |
 | Rødt Trondheim | R, city council | 2025-01-30 | Wanted to stop buying Teslas, voted down. Paywalled, only lead read | [Adressa](https://www.adressa.no/politikk/i/lwaElk/tesla-boikott-nedstemt) |
-| Syver Kleve Kolstad | Rød Ungdom | 2025-02-14 | Fake fines on Teslas in Ski, reported to the police by the county | [NRK](https://www.nrk.no/stor-oslo/akershus-fylkeskommune-politimelder-raud-ungdom-etter-tesla-stunt-1.17283155) |
 | Trygve Slagsvold Vedum | Sp, finance minister then | 2025-01-15 | Defends that the oil fund owns Tesla | [Storting](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2024-2025/refs-202425-01-15/?all=true) |
 | Liv Kari Eskeland | H, MP then | 2023-10-12 | Praises Musk's creativity | [Storting](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2023-2024/refs-202324-10-12/?all=true) |
 
-More, only about Musk or trade, is in the data file: Bergstø, Unneland, Høyer-Berntsen and Fiskaa (SV), Aydar and Sølvberg (R), Bjørlo (V), Trøen and Molberg (H).
+More, about Tesla shares, the car or trade, is in the data file: Aydar and Sølvberg (R), Bjørlo (V). Words that were only about Musk are left out.
 
 ## Suggested rating changes
 
@@ -111,7 +110,6 @@ No other changes. Nygård (Ap): add the 2026-08-11 words as evidence the other w
 
 ## Be careful
 
-- Molberg (H) rejects the comparison with Musk. Do not show Molberg as a Musk supporter.
 - Aftenposten "alko14" is not by Trædal. The Kampanje quote is not by Pollestad. The estate agent quote in Finansavisen is not by a politician.
 - Solberg's "førerløse vogntog" idea is from 2019, outside the period.
 
@@ -128,6 +126,6 @@ No other changes. Nygård (Ap): add the 2026-08-11 words as evidence the other w
 
 - Facebook and Instagram posts are not visible without login. X posts by the politicians were not searched here.
 - Paywalled, only lead read: VG 2024-03-21, Finansavisen, Aftenposten 2026-12-21, Adressa 2025-01-30.
-- roedt.no was not opened (bot check in round 1). The mdg.no search gave nothing readable.
+- Rødt programme: read later at roedt.no, a site closed to programs: no mention of self-driving cars, driver assistance or Tesla. The mdg.no search gave nothing readable.
 - Newspaper hits found but not read: Erlend Larsen, Varden 2022-04-08. Erna Solberg, iTromsø 2025-08-30 and Nordlys 2025-06-10. Trøen, Romerikes Blad 2026-03-28. Kristiansen and Tesla, Dagen 2026-12-22.
 - Podcasts, YouTube and Arendalsuka 2022 to 2025 are thinly covered.

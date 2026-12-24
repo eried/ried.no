@@ -1,3 +1,5 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # 08 Full scan of the Storting record
 
 Checked 2026-12-23. Period: January 2022 to 2026-12-23. FSD = Tesla FSD (Supervised) = Tesla Assisted Driving = Tesla Assistert Kjøring. It is driver assistance, the driver is responsible.
@@ -50,7 +52,7 @@ Weaker ones (side remarks, Tesla as a company) are only in the data file.
 
 Source: [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642)
 
-**Jørgen H. Kristiansen (KrF), 2026-10-08.** Will the government give input before the EU decides, and consider national recognition if the EU approves, as Denmark did? SVV had told them that Norway gave no input before the 6 October meeting.
+**Jørgen H. Kristiansen (KrF), 2026-10-08.** Will the government give input before the EU decides, and consider national recognition if the EU approves? It points to Denmark. SVV had told them that Norway gave no input before the 6 October meeting.
 - "vil regjeringen vurdere nasjonal anerkjennelse av systemet dersom det blir godkjent i EU"
 - "et avansert førerstøttesystem der føreren til enhver tid har ansvaret for kjøringen"
 

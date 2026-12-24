@@ -1,6 +1,8 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # 09. Press sweep, outlet by outlet
 
-Checked 2026-12-23. Period: January 2022 to 2026-12-23. Rating scale and rules: see BRIEF.md. Data: `data/r2/press.json` (61 finds).
+Checked 2026-12-23. Period: January 2022 to 2026-12-23. Data: `data/r2/press.json` (61 finds).
 
 ## Main points
 
@@ -54,7 +56,6 @@ Known from round 1 and confirmed: Vea, Knutsen, Amundsen, Mobasheri, Stav, Revil
 | Jonas Gahr Støre | Ap, prime minister | 2024-02-07 | Wants orderly work conditions, asked about Tesla and the Swedish strike | [Dagsavisen](https://www.dagsavisen.no/nyheter/store-med-musk-oppgjor-vi-skal-ha-ordnede-forhold-i-norge/6317953) |
 | Marie Sneve Martinussen | R, party leader | 2024-02-07 | Asked Støre to send Tesla a clear message on the Nordic work model | Same article |
 | Mímir Kristjánsson | R, MP | 2023-12-22 | MPs should not meet Tesla's lobbyist while there is no collective agreement | [FriFagbevegelse](https://frifagbevegelse.no/nyheter/rodt-oppfordrer-stortinget-til-a-boikotte-teslalobbyist-6.158.1014025.97c62ff365) |
-| Lene Westgaard-Halle | H, MP then | 2025-01-24 | Happy customer since 2013, next car is not a Tesla because of Musk | [Nettavisen](https://www.nettavisen.no/okonomi/hoyre-politiker-dropper-teslaen-vil-ikke-stotte-musk/s/5-95-2248617) |
 | Arild Hermstad | MDG, party leader | 2025-01-21 | Wants the oil fund out of Tesla | [Transit magasin](https://www.transitmag.no/2025/01/21/musk-gjorde-nazihilsen-mdg-vil-trekke-oljefondet-ut-av-tesla/) |
 | Eivind Trædal | MDG, Oslo city council | 2025-01-22 | Think twice before buying a Tesla | [NRK](https://www.nrk.no/sorlandet/eivind-traedal-_mdg_-mener-folk-bor-vaere-kritisk-til-elon-musk-1.17217642) |
 | Margit Dale, Lars Tarald Myrum | Sp, deputy mayor and mayor of Valle | 2025-02-22 | Dale wants the municipality to stop using Tesla, Myrum is unsure it helps | [NRK](https://www.nrk.no/sorlandet/tesla-debatt-i-valle_-_-vi-ma-ta-avstand-fra-det-som-skjer-i-usa-1.17311092) |
@@ -78,9 +79,6 @@ No change for Hoksrud, Svendsrud, Mehl, Hermstad, Støre, Kristjánsson and Mart
 
 ## Be careful
 
-- Document.no 2025-06-07 says Solberg ordered a Cybertruck. It reads as satire. Do not use it.
-- Document.no 2025-01-24 is about a deleted post by a local Ap member. One partisan source and a minor figure. Left out of the data.
-- The minister has no driving licence and has promised to try the test in about a year. Hoksrud (FrP) thinks a transport minister should have one. This says nothing about FSD. <https://www.aftenposten.no/norge/politikk/i/y5nmPa/kamzy-gunaratnam-blir-ny-samferdselsminister-har-ikke-foererkort>
 - Valle: the municipal council first said no to treating the Tesla case (Setesdølen 2025-03-04), then agreed to look at another car brand (Fædrelandsvennen 2025-03-27). Open leads only.
 
 ## Searches run

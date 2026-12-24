@@ -1,3 +1,5 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # 13 Promises and numbers
 
 Checked 2026-12-23. FSD = Tesla FSD (Supervised) = Tesla Assisted Driving (TAD) = Tesla Assistert Kjøring. The driver is responsible at all times.
@@ -41,7 +43,7 @@ SVV = Statens vegvesen. NTP = Nasjonal transportplan 2025-2036. TCMV = EU Techni
 - THE FAIR LIMIT: The same page in the plan warns about less attention and more speed. The minister would answer that a system with open safety questions is not mature.
 
 ### 6. Positive to technology, worried after the yes
-- PROMISE: Gunaratnam, 2026-10-16. Positive to new vehicle technology, and Norway will act on an EU approval under the EEA agreement. [Answer](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642)
+- PROMISE: Gunaratnam, 2026-10-16. Positive to new vehicle technology, and Norway will relate to an EU approval in line with the EEA agreement. [Answer](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642)
 - ACTION: Gunaratnam, 2026-12-21, six days after the EU vote (22 for, 0 against, 1 abstained). Worried about sudden takeover, speed over the limit and hands off in built-up areas. [VG](https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret)
 - THE FAIR LIMIT: The minister has not said no. The formal EU decision is expected in mid January 2027. Speed was a worry in October too.
 
@@ -150,7 +152,7 @@ Source: [SVV in-depth analysis 2025](https://hdl.handle.net/11250/5562262), publ
 | KrF | Yes | New technology, safety first | 61 to 63 |
 | V | Not found in the programme | Smart mobility, digital strategy | PDF 12, 42 |
 | MDG | Yes | Rules for autonomous vehicles so that traffic goes down | 89, 90 |
-| R | Not opened (bot check) | Not opened | |
+| R | Not checked again | Read later at roedt.no, a site closed to programs: no mention of self-driving cars, driver assistance or Tesla | |
 
 Before the election [Dagbladet 2025-08-17](https://borsen.dagbladet.no/nyheter/langer-ut-totalt-fravaerende/83438828) asked the parties about road safety. FrP, Ap, V, H, R, SV and KrF are quoted. None of them mentions driver assistance. Rødt and SV want lower speed on accident stretches.
 
@@ -170,8 +172,8 @@ Before the election [Dagbladet 2025-08-17](https://borsen.dagbladet.no/nyheter/l
 
 ## F. Time line numbers
 
-- Accepted in 13 EU countries on 2026-12-23: Netherlands 04-10, Lithuania 05-20, Estonia 05-29, Denmark 06-09, Belgium 06-10, Slovenia 09-07, Czechia 09-21, Croatia 09-29, Slovakia 10-16, Latvia 10-26, Finland 11-10, Italy 11-19, Germany 12-22. Sources: [TAD Norge](https://tadnorge.no/en/), [tracker](https://notanfsdtracker.com/tesla-fsd-europe-approved-tesla-assisted-driving/).
-- Switzerland: Tesla posted a rollout on 12-21. No confirmation from the authorities was found. Do not count it as an approval.
+- Accepted in 13 EU countries on 2026-12-23: Netherlands 04-10, Lithuania 05-20, Estonia 05-29, Denmark 06-09, Belgium 06-10, Slovenia 09-07, Czechia 09-21, Croatia 09-28, Slovakia 10-16, Latvia 10-26, Finland 11-10, Italy 11-19, Germany 12-22. Sources: [TAD Norge](https://tadnorge.no/en/), [tracker](https://notanfsdtracker.com/tesla-fsd-europe-approved-tesla-assisted-driving/).
+- Switzerland: approved by the road office on 2026-12-18, Tesla announced the start on 2026-12-21. Not an EU country.
 - Conflict: an RDW page from December says ten other countries. ETSC and the trackers have more. Use 13 with the date.
 - Days from the Dutch approval to 2026-12-23: 257. To the EU vote: 249.
 - EU vote 2026-12-15: 22 for, 0 against, 1 abstained, 4 not represented. [EU register](https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en)
@@ -231,7 +233,7 @@ Add to the evidence, same rating:
 
 ## Gaps
 
-- Rødt: programme not opened (bot check). Only Dagbladet was read.
+- Rødt programme: read later at roedt.no, a site closed to programs: no mention of self-driving cars, driver assistance or Tesla.
 - Finansavisen 2026-12-18 is paywalled, only lead read.
 - EU register page needs scripts. The vote numbers were read in round 1 and in TAD Norge.
 - Euro NCAP: no published grade for Tesla's system was found. An article with its view was blocked, so it is not used.

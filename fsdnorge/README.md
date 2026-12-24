@@ -4,6 +4,8 @@ Where Norwegian politics stands on Tesla FSD (Supervised), now called Tesla Assi
 
 This folder is the public page at https://ried.no/fsdnorge/. Feedback and mistakes: start a discussion.
 
-- `data/`: the final ratings, and every dated statement found, as CSV and JSON.
-- `research/`: the working notes behind them. If a note and the data differ, the data is right.
-- `tools/build.py`: turns the notes into the data.
+- `data/`: the final ratings, the votes and every dated statement found, as CSV and JSON. Votes, questions and minutes come from Stortinget (data.stortinget.no), under the Norwegian licence for open public data (NLOD).
+- A statement that rests only on automatic captions, on a search excerpt or on a file that no person has opened yet says so in its text.
+- `research/`: the working notes behind them, from 23 December 2026. If a note and the data differ, the data is right.
+- `tools/rebuild_json.py`: turns the CSV files into `data/data.json`. Fix the CSV files, then run it.
+- `fonts/`: Bricolage Grotesque, under the SIL Open Font License, see `fonts/OFL.txt`.

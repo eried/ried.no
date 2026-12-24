@@ -1,6 +1,8 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # Ap, the government and FrP, person by person
 
-Period: January 2022 to 2026-12-23. Data: `data/r2/apfrp.json`. Ratings and rules: see BRIEF.md.
+Period: January 2022 to 2026-12-23. Data: `data/r2/apfrp.json`.
 
 ## Count
 
@@ -18,7 +20,7 @@ The same person can have several finds. Tesla or Musk is recorded, but never cou
 
 - Only one person in Ap, the government or FrP is found with a view on Tesla FSD itself: Kamzy Gunaratnam (Ap).
 - FrP presents itself as the car party, but no statement from FrP, its members or its youth party on Tesla FSD or the EU vote of 2026-12-15 was found. This is silence, not a no.
-- FrP on self-driving in general: for good rules for testing and use (programme p. 101), and behind the 2022 majority for rule changes.
+- FrP on self-driving in general: for good rules for testing and use (programme p. 101), and part of the majority that voted in 2022 to ask the government to assess which rule changes are needed.
 - Best new person find: Bård Hoksrud (FrP), leader of the transport committee, praises driver assistance and is called a technology optimist.
 - Ap is split by level. Minister Nygård backed self-driving buses. Ap in Akershus calls the spending the wrong priority.
 - FrP says about electric van licences that Norway need not wait when the EU has decided (Hoksrud, 2026-06-19). That is not about FSD.
@@ -43,7 +45,7 @@ The same person can have several finds. Tesla or Musk is recorded, but never cou
 | Kirsti Leirtrø | Ap, Storting member, transport committee | 2022-11-29 | Mixed | Says new technology shall be tried, but not at the cost of safety on public roads. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2022-2023/refs-202223-11-29/?all=true) | no |
 | Frank Edvard Sve | FrP, Storting member, transport committee, rapporteur | 2022-11-29 | For | Presents and recommends the majority proposal for more advanced testing of autonomous vehicles. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2022-2023/refs-202223-11-29/?all=true) | no |
 | Arbeiderpartiet, Storting group | Ap, Storting group | 2022-11-29 | Against | Voted against asking which rule changes would open for autonomous vehicles in normal traffic on chosen roads. Supported the three other requests on testing. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2022-2023/refs-202223-11-29/?all=true) | no |
-| Fremskrittspartiet, Storting group | FrP, Storting group | 2022-11-29 | For | Was behind the majority that asked for rule changes for autonomous vehicles in normal traffic on chosen roads. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2022-2023/refs-202223-11-29/?all=true) | no |
+| Fremskrittspartiet, Storting group | FrP, Storting group | 2022-11-29 | For | Was part of the majority that voted to ask the government to assess which rule changes are needed for autonomous vehicles in normal traffic on chosen roads. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2022-2023/refs-202223-11-29/?all=true) | no |
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2023-03-27 | Against | TU reports that the minister spoke dismissively about the self-driving bus trial in Kongsberg. Paywalled, only the lead was read. | [Teknisk Ukeblad](https://www.tu.no/artikler/nygard-kalte-norsk-autonomi-prosjekt-for-jippo-joye-meg-dette-var-jo-veldig-bakpa-br/528023) | no |
 | Horten FrP | FrP, Local party, Horten municipality | 2023-09-03 | For | Before the local election the local party wanted self-driving buses from the railway station instead of a campus road. Paywalled, only the headline and lead were read. | [Gjengangeren](https://www.gjengangeren.no/ogsa-frp-dropper-campusveien-vil-ha-selvkjorende-busser-fra-stasjonen/s/5-60-953840) | yes |
 | Bjørn-Kristian Svendsrud | FrP, Member of the municipal executive board, Horten | 2023-09-03 | For | The newspaper tags the article on self-driving buses in Horten with this name. The speaker is not shown in the open part. Lead, not confirmed. | [Gjengangeren](https://www.gjengangeren.no/ogsa-frp-dropper-campusveien-vil-ha-selvkjorende-busser-fra-stasjonen/s/5-60-953840) | yes |
@@ -54,7 +56,6 @@ The same person can have several finds. Tesla or Musk is recorded, but never cou
 | Fremskrittspartiet, Akershus | FrP, County council group, Akershus | 2026-03-16 | For | Second hand. Terje Hegge (H) writes that FrP is among the parties that long have backed new technology in public transport in Akershus. | [Romerikes Blad](https://www.rb.no/var-hest-og-kjerre-bedre-arbeiderpartiet/o/5-43-2697870) | yes |
 | Steinar Ottesen | Ap, County council member, Akershus | 2026-03-20 | Against | Op-ed: calls spending on research into self-driving buses and cars the wrong priority now. Points to open questions on safety, liability and rules. Words seen: "feil prioritering til feil tid". | [Romerikes Blad](https://www.rb.no/ap-vil-heller-ha-billigere-billetter-enn-dyre-eksperimenter/o/5-43-2702060) | yes |
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2026-03-24 | For | Speech at the ITS day: 119 test permits in eight years. The government shall be a technology optimist, with safety and trust first. | [regjeringen.no](https://www.regjeringen.no/no/aktuelt/tale-pa-its-dagen-2026/id3154276/) | no |
-| Jon-Ivar Nygård | Ap, Minister of Transport | 2026-04-10 | For | Calls it exciting that the bus in Stavanger runs without a driver at the wheel. Sees it as a help where drivers are lacking. | [NRK](https://www.nrk.no/rogaland/historisk_-kolumbus-kjorer-uten-sjafor-pa-bussen-i-stavanger-1.17841909) | no |
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2026-04-10 | Neutral | Official calendar: rode a self-driving bus at Autopia Expo in Stavanger. | [regjeringen.no](https://www.regjeringen.no/no/aktuelt/samferdselsministeren-besoker-stavanger/id3155876/) | yes |
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2026-05-07 | For | A photo caption says the minister and Statens vegvesen are positive to exploring autonomous vehicles on Norwegian roads. Caption only. | [Yrkesbil](https://www.yrkesbil.no/autonom-autonome-kjoretoy-forerlos/apner-for-flere-selvkjorende-kjoretoy-dette-er-et-stort-steg/4170082) | yes |
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2026-05-29 | Mixed | After a bus crash in Gothenburg: big ambitions for new technology, but safety first and a safety driver until the technology is documented as safe. | [ABC Nyheter](https://www.abcnyheter.no/nyheter/krasjet-i-sverige-far-kjore-uten-forer-i-norge/1556203) | no |
@@ -82,7 +83,7 @@ The same person can have several finds. Tesla or Musk is recorded, but never cou
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2026-02-12 | Mixed | Says advanced driver assistance already gives safety gains, but drivers must understand the systems. | [Logistikk Inside](https://www.logistikkinside.no/autonome-lastebiler-autonomi-jon-ivar-nygard/samferdselsministeren-advarer-om-sarbarhet-i-autonom-transport/1211482) | no |
 | Bård Hoksrud | FrP, Storting member, leader of the transport committee | 2026-12-10 | Mixed | Asks who is responsible when driver assistance uses wrong speed limits and cars suddenly change speed. Wants errors fixed fast. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131721) | no |
 | Kamzy Gunaratnam | Ap, Minister of Transport | 2026-12-21 | Neutral | Answers that car makers are responsible for their driver assistance systems and that Statens vegvesen is responsible for the official speed limit data. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131721) | no |
-| Bård Hoksrud | FrP, Storting member, leader of the transport committee | not shown | For | Interview in Motorføreren 1-2026, pages 22 and 23, early 2026. Is described as a self-declared technology optimist, drives an electric Hyundai Kona and is glad for assistance that beeps and helps hold the speed. Words seen: "Da er det greit å ha teknologi som sier ifra". | [Motorføreren (MA Rusfri Trafikk)](https://www.marusfritrafikk.no/wp-content/uploads/2021/04/Motorforeren-1-2026_web.pdf) | yes |
+| Bård Hoksrud | FrP, Storting member, leader of the transport committee | not shown | For | Interview in Motorføreren 1-2026, pages 22 and 23, early 2026. Is described as a self-declared technology optimist and is glad for assistance that beeps and helps hold the speed. Words seen: "Da er det greit å ha teknologi som sier ifra". | [Motorføreren (MA Rusfri Trafikk)](https://www.marusfritrafikk.no/wp-content/uploads/2021/04/Motorforeren-1-2026_web.pdf) | yes |
 
 ## Finds: Promises
 
@@ -102,24 +103,22 @@ The same person can have several finds. Tesla or Musk is recorded, but never cou
 
 ## Finds: Tesla or Musk
 
-Not about FSD. Do not use as a view on FSD.
+Not about FSD, so not a view on FSD.
 
 | Name | Party, role then | Date | Direction | What | Source | New |
 |---|---|---|---|---|---|---|
 | Morten Stordalen | FrP, Storting member, transport committee | 2023-10-16 | Neutral | Uses the Tesla Model Y as an example in a question on EU licence rules and heavy electric cars. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=86714) | no |
 | Per Vidar Kjølmoen | Ap, Storting member, labour spokesperson | 2023-12-08 | Against | Called Tesla Norway in to a meeting at the Storting over its stance on collective agreements. | [FriFagbevegelse](https://frifagbevegelse.no/nyheter/tesla-norge-innkalles-til-hastemote-pa-stortinget-6.158.1010523.0ccd5f6999) | no |
-| Tuva Moflag | Ap, Storting member | 2024-01-13 | Against | Drives a Model X with a sticker for a collective agreement. Calls Tesla's line an attack on the Nordic work model. | [E24](https://e24.no/naeringsliv/i/wAWj75/moette-tillitsvalgte-om-tesla-finner-oss-ikke-i-dette) | no |
+| Tuva Moflag | Ap, Storting member | 2024-01-13 | Against | Wants a collective agreement at Tesla. Calls Tesla's line an attack on the Nordic work model. | [E24](https://e24.no/naeringsliv/i/wAWj75/moette-tillitsvalgte-om-tesla-finner-oss-ikke-i-dette) | no |
 | Torbjørn Vereide | Ap, Storting member | 2024-01-13 | Against | Met the union in Sarpsborg and asked Musk and Tesla to respect the Norwegian work model. | [E24](https://e24.no/naeringsliv/i/wAWj75/moette-tillitsvalgte-om-tesla-finner-oss-ikke-i-dette) | no |
 | Marius Arion Nilsen | FrP, Storting member | 2024-02-20 | For | Nominated Elon Musk for the Nobel Peace Prize, for free speech and technical development. | [NRK](https://www.nrk.no/nyheter/marius-nilsen-_frp_-nominerer-elon-musk-til-fredsprisen-1.16771638) | no |
-| Siri Sandvik | Ap, Local politician, Stad municipality | 2024-11-30 | Against | Put the Tesla up for sale in protest against Elon Musk. | [iNyheter](https://inyheter.no/30/11/2024/selger-teslaen-i-protest-mot-elon-musk/) | yes |
 | Jonas Gahr Støre | Ap, Prime Minister | 2025-01-06 | Against | Finds it worrying that Musk interferes in the politics of other countries. | [Kampanje](https://kampanje.com/pr/2025/01/store-om-elon-musk---bekymringsfullt/) | no |
 | Sylvi Listhaug | FrP, Party leader | 2025-01-08 | Against | Says it is unacceptable to interfere actively with means that can affect an election in another country. Asked about Musk. | [Børsen](https://borsen.dagbladet.no/nyheter/musk-advarsel-helt-uakseptabelt/82486831) | yes |
 | Jon-Ivar Nygård | Ap, Minister of Transport | 2025-02-07 | Neutral | Explains that an imported Cybertruck was approved under the rule for used cars from the USA and Canada. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100297) | no |
 | Jens Stoltenberg | Ap, Minister of Finance | 2025-02-12 | Neutral | Says the oil fund is not a political tool when asked about its Tesla shares. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100469) | no |
 | Karianne Tung | Ap, Minister of Digitalisation | 2025-02-21 | Neutral | Gives figures for public purchase of Teslas in 2022 to 2024 and says public buyers choose freely. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100572) | no |
-| Hans Andreas Limi | FrP, Deputy party leader | 2025-05-03 | Against | Says Musk is no model for FrP's minister for cuts, and adds not driving a Tesla either. | [NTB, sol.no](https://sol.no/nyheter/frp-forslag-musk-er-ingen-modell/83039362) | yes |
+| Hans Andreas Limi | FrP, Deputy party leader | 2025-05-03 | Against | Says Musk is no model for FrP's minister for cuts. | [NTB, sol.no](https://sol.no/nyheter/frp-forslag-musk-er-ingen-modell/83039362) | yes |
 | Karianne Tung | Ap, Minister of Digitalisation | 2026-02-11 | Neutral | Will not block Musk's chatbot Grok, but says trust suffers when AI is used to deceive. | [Nettavisen](https://www.nettavisen.no/nyheter/karianne-tung-vil-ikke-blokkere-grok-tross-bildeskandale/s/5-95-2875627) | yes |
-| Jon-Ivar Nygård | Ap, Minister of Transport | 2026-04-17 | For | Drives a Tesla Model 3 and says Tesla is far ahead on electric car technology. | [TV 2 Broom](https://www.tv2.no/broom/derfor-velger-ap-toppen-tesla/18757513/) | no |
 | Bjørn Larsen | FrP, Storting member | 2026-10-21 | For | Asks for support to homes that want Starlink or similar services instead of fixed broadband. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=129848) | yes |
 | Torgeir Micaelsen | Ap, Minister of Digitalisation | 2026-10-28 | Neutral | Answers that satellite services such as Starlink are a real alternative for some homes. | [Stortinget](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=129848) | yes |
 | Tor Mikkel Wara | FrP, Storting member | 2026-11-15 | For | Op-ed on climate policy: says Tesla and Chinese makers were much quicker than European ones on electric cars. | [Dagbladet](https://www.dagbladet.no/meninger/paris-avtalen-virker-ikke/85370575) | yes |
@@ -133,7 +132,7 @@ Not about FSD. Do not use as a view on FSD.
 
 ## Kamzy Gunaratnam, before and after taking office
 
-- Before 2026-09-11: nothing found on Tesla, self-driving or driver assistance. Has no driving licence and uses public transport. <https://www.aftenposten.no/norge/politikk/i/y5nmPa/kamzy-gunaratnam-blir-ny-samferdselsminister-har-ikke-foererkort>
+- Before 2026-09-11: nothing found on Tesla, self-driving or driver assistance.
 - After: positive to vehicle technology and AI in general, worried about three parts of Tesla's system, waits for the EU.
 - Other finds: easier bus lane access for electric vans, 2026-11-06. <https://www.regjeringen.no/no/aktuelt/el-varebiler-kollektivfelt/id3191979/>
 

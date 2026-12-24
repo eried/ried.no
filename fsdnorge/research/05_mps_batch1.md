@@ -1,3 +1,5 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # Storting members, batch 1 (Ap)
 
 Period: January 2022 to 2026-12-23. 39 people, each searched by full name.
@@ -75,7 +77,6 @@ No one in this batch was found naming Tesla FSD or Tesla Assisted Driving.
 
 - Per Vidar Kjølmoen, December 2023: called Tesla Norge to a meeting at the Storting about union rights. Tesla did not come and answered in writing. <https://e24.no/naeringsliv/i/zEpyow/arbeiderpartiet-hasteinnkaller-tesla-norge-til-stortinget> <https://www.frifagbevegelse.no/nyheter/tesla-norge-innkalles-til-hastemote-pa-stortinget/576520>
 - Jon-Ivar Nygård, 2025-02-07: explained why a Cybertruck could be approved in Norway. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100297>
-- Jon-Ivar Nygård, 2026-04-17: drives a Tesla Model 3. <https://www.tv2.no/broom/derfor-velger-ap-toppen-tesla/18757513/>
 - Kjølmoen (2022-12-20) and Sandtrøen (2022-05-30) used a Tesla trip as an example in debates on road spending. Not about the technology. <https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2022-2023/refs-202223-12-20/?m=2> <https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2021-2022/refs-202122-05-30/?m=12>
 
 ## Searches run
@@ -94,5 +95,5 @@ No one in this batch was found naming Tesla FSD or Tesla Assisted Driving.
 - Linnea Lie Holen has been a member for only a few days. No Storting email, speech or account found. The Ap profile page shows only the general address post@arbeiderpartiet.no.
 - No confirmed account: Hagenborg, Sandnes, Alvær, Holen, Sørensen, Hop and Rafaelsen. Use the Storting email, except for Holen.
 - The Facebook links for Estil, Qureshi, Bakervik and Blikra come from their Ap profile page but did not open without login. They may be old or closed.
-- Left out on purpose: personal Facebook profiles of Eriksen, Hagenborg and Blikra, an X account where Mona Nilsen says the posts are private, an empty X account in the name of Merkesdal, and old X accounts in the names of Waagen and Hop that show no political role. The X handle evenaroed (Even A. Røed) from Wikidata does not exist.
+- Left out on purpose: personal profiles without a political role.
 - X accounts of Blikra and Monica Nielsen are real but old. The profile text shows an earlier role.

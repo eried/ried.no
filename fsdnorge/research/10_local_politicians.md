@@ -1,6 +1,8 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # Local and county politicians, next election 13 September 2027
 
-Period: January 2022 to 2026-12-23. Data: `data/r2/local.json`. Ratings and rules: see BRIEF.md.
+Period: January 2022 to 2026-12-23. Data: `data/r2/local.json`.
 
 ## First: the Akershus vote, checked in the minutes
 
@@ -38,7 +40,7 @@ Sources: [case minutes](https://api.einnsyn.no/dokumentobjekt/do_01kjvt6hh7e4p98
 
 Ap's own budget for 2026 wanted instead: a crisis package for buses (proposal 57, only Ap, 10 votes) and on-demand transport (Pilot Nes+) in Nes, Hurdal, Aurskog-Høland, Jevnaker and Lunner (proposal 58, Ap and MDG, 13 votes). Both fell.
 
-Safe line for a video: "Akershus, 26 February 2026: only Ap voted no to the case on Ruter's self-driving ride share." Do not say that Ap voted against money, and do not say that Ap is against the technology. Ap says it is not.
+Akershus, 26 February 2026: only Ap voted no to the case on Ruter's self-driving ride share. It was not a vote on money, and Ap says that it is not against the technology.
 
 All 25 council meetings from October 2023 to December 2026 are in eInnsyn. 22 minutes were read for self-driving words. Not read: 17 October 2023, 15 February 2024 and 1 June 2026. The December 2026 budget minutes have no hit.
 
@@ -60,7 +62,7 @@ The same person or party can have several finds. Party votes count as one find e
 - Only one local public case names Tesla: Oslo city government case 222/26. It says the system in Europe is level 2 and that the driver has full responsibility.
 - The clearest local fight is Akershus: Høyre for, Ap against the spending.
 - H has the most local promises for self-driving transport: Akershus, Østfold, Innlandet, Troms, Nordland, Bergen and Råde.
-- MDG is split: Stavanger, Moss and Ålesund are for trials, Oslo wants strict rules or a ban.
+- MDG is split: Stavanger, Moss and Ålesund are for trials, Oslo wants strict rules.
 - FrP is split too: Bergen FrP is positive to tests, but FrP and H in Stavanger wanted to end a bus pilot in 2022.
 - Oslo city council has not voted on case 222/26 yet. It comes in 2027, the election year.
 
@@ -73,7 +75,7 @@ The same person or party can have several finds. Party votes count as one find e
 | FrP | Bergen programme. Akershus platform. Voted against limiting the project in Akershus, 2024 and 2025 | Moi Nilsen wanted to end the Stavanger bus pilot, 2022-02-23 |
 | V | Asker council proposal and Mathisen. Vea in Oslo. Akershus platform. Voted to keep the Stavanger pilot | Vea against self-driving buses in place of the Fornebu metro, 2022-05-25 |
 | KrF | Rogaland programme. Akershus platform. Voted against limiting the project in Akershus, 2024 and 2025 | None found |
-| MDG | Programmes in Stavanger and Moss, Ålesund page. Stav in Oslo 2023. Voted to keep the Stavanger pilot. Voted against proposals 48 and 56 in Akershus | Oslo draft 2027-2031: strict rules or full ban. Wilhelmsen, 2026-10-30. Backed proposal 14 in Akershus, 2024 |
+| MDG | Programmes in Stavanger and Moss, Ålesund page. Stav in Oslo 2023. Voted to keep the Stavanger pilot. Voted against proposals 48 and 56 in Akershus | Oslo, final proposal of 2026-12-19: local power to regulate and limit. Wilhelmsen, 2026-10-30. Backed proposal 14 in Akershus, 2024 |
 | SV | Rogaland programme: small autonomous buses. Voted yes to the Akershus case in committee, 2026-02-10 | With Ap to limit the project in Akershus, 2024 and 2025. Oslo programme sets strict limits |
 | Sp | Proposed Østfold programme and Ringerike programme. Voted to keep the Stavanger pilot. Voted yes to the Akershus case in committee, 2026-02-10 | With Ap to limit the project in Akershus, 2024 and 2025 |
 | R | Not recorded against in Akershus, 2026-02-26 | Rise Knutsen, Amundsen and Mobasheri in Oslo. With Ap to limit the project in Akershus, 2024 and 2025 |
@@ -103,7 +105,7 @@ Buskerud's plan was adopted by all parties in that council, so it counts for eac
 | Hoda Imad | Ap, Member of the transport committee, Akershus county council | 2026-02-10 | selfdriving | Against | Entered Ap's statement in the minutes: harder priorities are needed, and ordinary public transport comes before large automation projects. | [Akershus committee minutes](https://api.einnsyn.no/dokumentobjekt/do_01kh5t4j0de31r2xch78kmk08n/download) | yes |
 | Youth county council, Akershus | No party, Advisory youth council, county | 2026-02-05 | selfdriving | For | Positive to the work with automated on-demand transport, but it must not push aside ordinary on-demand transport in rural areas. Unanimous. | [Akershus youth council minutes](https://api.einnsyn.no/dokumentobjekt/do_01kgs9ezxce25ve73habdfh26f/download) | yes |
 | Ap, SV, Sp and R groups, Akershus county council | Ap, SV, Sp, R, County council groups | 2025-12-11 | selfdriving | Against | Budget proposal 56: Ruter must put core service first and consider the size of its innovation work, including the self-driving project. INP and PP also voted yes. It fell. H, FrP, V, MDG and KrF voted no. | [Akershus county council minutes](https://api.einnsyn.no/dokumentobjekt/do_01kckaff13ewetenj844nyrq5j/download) | yes |
-| Asker municipal council | V and partners, majority, Municipal council | 2025-12-09 | selfdriving | For | Asked for a case on autonomous cars, buses and boats, and to consider applying for a trial. The vote per party was not found. | [Asker action programme 2026-2029](https://www.asker.kommune.no/contentassets/33055f6274fd437f858bbc20c074a890/handlingsprogram-2026-2029---oppdatert-etter-kommunestyrets-vedtak-09.12.25.pdf) | yes |
+| Asker municipal council | V and partners, majority, Municipal council | 2025-12-09 | selfdriving | For | Asked for a case on autonomous cars, buses and boats, and to consider applying for a trial. | [Asker action programme 2026-2029](https://www.asker.kommune.no/contentassets/33055f6274fd437f858bbc20c074a890/handlingsprogram-2026-2029---oppdatert-etter-kommunestyrets-vedtak-09.12.25.pdf) | yes |
 | Håkon Snortheim | H, County commissioner for transport, Akershus | 2025-11-24 | selfdriving | For | Signed the county government's case with Anette Solli. It says more experience with self-driving shared rides is wanted, also in Akershus, and that costs must be studied more. | [Akershus county government case 252/25](https://api.einnsyn.no/dokumentobjekt/do_01kg4vs53cehxvpgk2za0prza9/download) | yes |
 | Mari Rise Knutsen | R, Member of Oslo city council | 2025-11-11 | selfdriving | Against | Calls Ruter's self-driving cars waste and a toy project, and wants more ordinary public transport. | [VårtOslo](https://www.vartoslo.no/anbefalt-enova-eu/ruters-selvkjorende-biler-i-groruddalen-har-kostet-naer-50-000-kroner-per-tur/1039570) | no |
 | Buskerud county council | All parties, unanimous, County council | 2025-06-17 | promise | For | Transport plan 2026-2029: keep testing on-demand service that can become self-driving, and test self-driving in Fjordbyen (Lierstranda). | [Buskerud transport plan 2026-2029](https://bfk.no/_f/p104/ib5ce069f-55d1-4475-a609-030ae82f16b2/handlingsprogram-samferdsel-web-2.pdf) | yes |
@@ -142,7 +144,7 @@ Buskerud's plan was adopted by all parties in that council, so it counts for eac
 | Østfold Sp | Sp, Local party branch | undated | promise | For | Proposed programme 2023-2027: push to try and use driverless buses and ferries. The adopted text was not found. | [Party programme](https://www.senterpartiet.no/lokallag-og-fylkeslag/ostfold/fylkes%C3%A5rsm%C3%B8te2023/Sak%2010%20Fylkestingsprogram%202023%20-%202027.pdf/_/attachment/download/5bf0508d-4b3a-4868-9ad3-3b51d6665d28:68d2e021e5855952feea3869d52b765f430eb188/Sak%2010%20Fylkestingsprogram%202023%20-%202027.pdf) | yes |
 | Ringerike Sp | Sp, Local party branch | undated | promise | For | Programme 2023-2027: make way for clean, driverless buses. | [Party programme](https://www.senterpartiet.no/lokallag-og-fylkeslag/Buskerud/ringerike/valgprogram-2023-2027) | yes |
 | Oslo SV | SV, Local party branch | undated | promise | Mixed | Programme 2023-2027: only for the needs of residents, with strict limits, as part of public transport. | [Party programme](https://oslo.sv.no/wp-content/uploads/sites/2/2023/03/oslo-svs-valgprogram-2023-2027-vedtatt-pa-arsmotet.pdf) | no |
-| Oslo MDG | MDG, Local party branch | undated | promise | Against | First draft 2027-2031 has two options: strict rules and only in public transport, or no self-driving vehicles on the road at all. | [Party programme](https://oslo.mdg.no/wp/files/2026/05/Forstutkast-til-Oslo-program-2027-2031-offisiell-versjon.pdf) | no |
+| Oslo MDG | MDG, Local party branch | undated | promise | Against | First draft 2027-2031 has two options: strict rules and only in public transport, or no self-driving vehicles on the road at all. The final proposal of 2026-12-19 dropped both. | [Party programme](https://oslo.mdg.no/wp/files/2026/05/Forstutkast-til-Oslo-program-2027-2031-offisiell-versjon.pdf) | no |
 | Ålesund MDG | MDG, Local party branch | undated | promise | For | Supports driverless public transport. Undated page. | [Party programme](https://aalesund.mdg.no/alesundmal-7/) | no |
 | Unge Høyre | H youth, Youth party | undated | selfdriving | For | Wants looser rules for the use of self-driving transport technology. Undated policy page. | [Youth party policy page](https://ungehoyre.no/politikk/var-politikk/transport/) | no |
 | Unge Venstre | V youth, Youth party | undated | selfdriving | For | Wants laws that allow and make way for autonomous and self-driving transport. Undated policy page. | [Youth party policy page](https://www.ungevenstre.no/politikk/kollektivtransport) | no |
@@ -157,8 +159,8 @@ Quotes in the data come only from public records. Press and opinion texts are in
 | Akershus | Case PS 23/2026 and votes in 2024 and 2025 | See top of this note |
 | Oslo | Case 222/26, adopted by the city government 2026-12-17. Goes to the city council in 2027 | No council vote yet. H and V: open, with rules. MDG: warns. R: waste of money |
 | Stavanger | Committee case 23/22, 2022-02-23, self-driving bus at Badedammen | H and FrP (4) wanted to end it. Ap, FP, MDG, Sp and V (7) kept it |
-| Stavanger, Kolumbus | Bus without safety driver tested 2026-04-10, [NRK](https://www.nrk.no/rogaland/historisk_-kolumbus-kjorer-uten-sjafor-pa-bussen-i-stavanger-1.17841909) | No vote found. Minister Nygård (Ap) was there and was positive |
-| Asker | Council asked for a case on autonomous vehicles, 2025-12-09 | Proposal from V and partners got a majority. Votes per party not found |
+| Stavanger, Kolumbus | Since April 2026 the driver may be away from the driver seat, but an operator on board is still required, says Statens vegvesen in [ABC Nyheter](https://www.abcnyheter.no/nyheter/krasjet-i-sverige-far-kjore-uten-forer-i-norge/1556203). | No vote found. Minister Nygård (Ap) had a ride in a self-driving bus on the [programme](https://www.regjeringen.no/no/aktuelt/samferdselsministeren-besoker-stavanger/id3155876/) that day |
+| Asker | Council asked for a case on autonomous vehicles, 2025-12-09 | Proposal from V and partners got a majority |
 | Buskerud, Drammen, Brakar | Plan 2026-2029 wants self-driving tests in Fjordbyen | Unanimous, 2025-06-17 |
 | Lørenskog | Part of Ruter's pilot area with Groruddalen. The municipality also helped pay the AutoBus study, [Kunnskapsbyen](https://kunnskapsbyen.no/nyheter/selvkjorende-busser-i-lorenskog) | No party vote found |
 | Ski, Nordre Follo | Pilot with two vehicles in 2021, described in the [mobility plan](https://www.nordrefollo.kommune.no/globalassets/nordre-follo/om-nordre-follo/styringsdokumenter/temaplaner-og-strategier/temaplan-for-mobilitet-endelig-versjon.pdf) | No party vote found |

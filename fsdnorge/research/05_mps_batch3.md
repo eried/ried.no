@@ -1,6 +1,8 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # MPs, batch 3: 39 members of the Storting (FrP, Høyre, KrF)
 
-Checked one by one up to 23.12.2026, for the period January 2022 to December 2026. Rating scale as in the brief.
+Checked one by one up to 23.12.2026, for the period January 2022 to December 2026.
 
 ## Result
 
@@ -96,7 +98,6 @@ None found for this batch.
   - @PWillyAmundsen on X, which is a parody.
   - @ListhaugFrP on X, no visible posts and not linked by the party.
   - siljehjemdal on Instagram, nothing on the profile shows who it is.
-  - Personal Facebook profiles of Midtun and Wara, which are not public pages.
 - No official account for Rune Midtun, Stian Storbukås and Hans Edvard Askjer. Use the Storting email.
 
 ## Searches run

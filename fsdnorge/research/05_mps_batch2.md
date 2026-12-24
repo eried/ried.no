@@ -1,3 +1,5 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # Storting members, batch 2 (Ap and FrP)
 
 Period: January 2022 to 2026-12-23. 39 people (10 Ap, 29 FrP), each searched by full name.
@@ -88,7 +90,7 @@ Sources: <https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Inns
 
 None of this is used in a rating.
 
-- Tuva Moflag (Ap): wants a collective agreement at Tesla and owns a Tesla with a sticker that says so. Fagbladet 2024-01-12 <https://www.fagbladet.no/nyheter/tuva-moflag-ap-det-gir-helt-klart-en-bismak-a-vaere-tesla-eier-i-dag/109962>, E24 2024-01-13 <https://e24.no/naeringsliv/i/wAWj75/moette-tillitsvalgte-om-tesla-finner-oss-ikke-i-dette>
+- Tuva Moflag (Ap): wants a collective agreement at Tesla. E24 2024-01-13 <https://e24.no/naeringsliv/i/wAWj75/moette-tillitsvalgte-om-tesla-finner-oss-ikke-i-dette>
 - Torbjørn Vereide (Ap): met the union about the Tesla conflict. Same E24 article.
 - Marius Arion Nilsen (FrP): nominated Elon Musk for the Nobel Peace Prize, for free speech and Starlink. NRK 2024-02-20 <https://www.nrk.no/nyheter/marius-nilsen-_frp_-nominerer-elon-musk-til-fredsprisen-1.16771638>
 - Hans Andreas Limi (FrP): warned against politics in the oil fund and used calls to sell Tesla shares as an example. Storting 2025-10-23 <https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2025-2026/refs-202526-10-23/?all=true>
@@ -111,6 +113,6 @@ None of this is used in a rating.
 - Transcripts from December 2026 are marked as not final by the Storting.
 - Comments behind paywalls in local papers were not read.
 - No account confirmed for Vebjørn Gorseth, Anette Carnarius Elseth, Bjørn Larsen, Finn Krokeide, Hilde Grande, Joakim Myklebost Tangen, Mats Henriksen, Morgan Langfeldt, Morten Kolbjørnsen. Use the Storting email.
-- Left out because the owner could not be confirmed: X accounts with the names of Strifeldt, Jonsterhaug and Wold, and Instagram for Sivertsen. Left out because the profile is private: Instagram for Gorseth, Svendsrud and Gulati.
+- Left out because the owner could not be confirmed: X accounts with the names of Strifeldt, Jonsterhaug and Wold, and Instagram for Sivertsen.
 - Wrong in the input file: X for Mathisen is suspended and X for Moflag does not exist.
 - Old X accounts, the profile text is out of date or missing: Sundnes, Vasvik, Vereide, Linge, Sivertsen, Engen-Helgheim. The Vasvik account is confirmed only through Wikidata.

@@ -1,6 +1,8 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # 06. Tesla clubs and public voices in Norway
 
-Checked 2026-12-23. Period: January 2022 to 2026-12-23. Rating scale and rules: see BRIEF.md.
+Checked 2026-12-23. Period: January 2022 to 2026-12-23.
 
 Politicians, ministers and Statens vegvesen staff are in other files. Private people who only posted an opinion are not listed. No attempt was made to identify anonymous accounts.
 
@@ -16,15 +18,15 @@ Count of voices per rating:
 
 | Rating | Count |
 |---|---|
-| Positive | 5 |
-| Indirectly positive | 5 |
-| Independent | 5 |
+| Positive | 4 |
+| Indirectly positive | 4 |
+| Independent | 4 |
 | Indirectly negative | 5 |
 | Negative | 1 |
-| No public position found | 7 |
-| Total | 28 |
+| No public position found | 6 |
+| Total | 24 |
 
-The TOCN club, its leader, its deputy leader and one board writer are counted as four voices. ETSC is counted but is not Norwegian.
+ETSC is counted but is not Norwegian.
 
 ## Part 1. Clubs and communities
 
@@ -65,9 +67,9 @@ The TOCN club, its leader, its deputy leader and one board writer are counted as
 |---|---|---|---|---|---|---|---|---|---|---|
 | Elbilforum.no | Forum | Run by Norsk elbilforening | Web https://elbilforum.no, FSD thread https://elbilforum.no/index.php?topic=53631 (300 pages) | not found | Norwegian | 2026-12-23 | No public position found | https://elbilforum.no/index.php?topic=53631 | yes | Has Tesla boards. Views in threads are private users and are not rated. |
 | Tesla Motors Club, Norway subforum | Forum, international site | Informal | Web https://teslamotorsclub.com/tmc/forums/norway.83/ | not found | English | 2025-05-06 | No public position found | https://teslamotorsclub.com/tmc/forums/norway.83/ | yes | Quiet. |
-| TAD Norge | Tracking site and X account | Informal, says it is independent | Web https://tadnorge.no/, X https://x.com/TADNorge, https://github.com/OleBee/tesla-fsd-norge | 156 X followers (2026-12-23) | Norwegian | 2026-12-22 | Positive (X account). The site itself is factual | https://x.com/TADNorge/status/2135427766317175128 | yes | X account opened November 2026. |
+| TAD Norge | Tracking site and X account | Informal, says it is independent | Web https://tadnorge.no/, X https://x.com/TADNorge | 156 X followers (2026-12-23) | Norwegian | 2026-12-22 | Positive (X account). The site itself is factual | https://x.com/TADNorge/status/2135427766317175128 | yes | X account opened November 2026. |
 | selvkjoring.no | News and guide site, and X account | Informal, run by Bjelke Solutions AS | Web https://selvkjoring.no/, X https://x.com/selvkjoring | 221 X followers (2026-12-23) | Norwegian | 2026-12-23 | Independent | https://selvkjoring.no/om | yes | Covers all makers, not only Tesla. |
-| Patrick Janson, FSD report | Analysis site | Informal | Web https://fsd.patrickjanson.no/ | not found | Norwegian | 2026-11-10 | Positive | https://fsd.patrickjanson.no/ | yes | Byline says GrokBot (AI assisted). The page has a Tesla referral link. |
+| fsd.patrickjanson.no | Analysis site | Informal | Web https://fsd.patrickjanson.no/ | not found | Norwegian | 2026-11-10 | Positive | https://fsd.patrickjanson.no/ | yes | Byline says GrokBot (AI assisted). The page has a Tesla referral link. |
 | Norwegian Nerd | X account, anonymous | Informal | Web https://elonpulse.net, X https://x.com/ShipGeneration | 8,253 X followers (2026-12-23) | English | 2026-12-23 | Positive | https://x.com/ShipGeneration/status/2135430958513791398 | yes | - |
 | Effekt | YouTube car channel | Informal | Web https://www.effektnorge.no/, Instagram https://www.instagram.com/effekt_norge/, YouTube https://www.youtube.com/@EffektNorge, TikTok https://www.tiktok.com/@effektnorge | 10,800 YouTube subscribers, 2,620 Instagram followers (2026-12-23) | Norwegian | 2026-12-15 | No public position found | https://www.youtube.com/watch?v=8rEe-TfrY6I | yes (video not watched) | Video on the EU vote. No stance read. Uses a Tesla referral link. |
 | Bjørn Nyland | YouTube EV channel | Informal | X https://x.com/BjornNyland, YouTube https://www.youtube.com/@bjornnyland | 14,200 X followers (2026-12-23) | English | YouTube active in 2026. Last X post seen 2022-12-09 | No public position found | https://www.youtube.com/@bjornnyland | yes | YouTube subscriber count not confirmed. |
@@ -106,46 +108,43 @@ Largest Facebook groups: https://www.facebook.com/groups/TeslaOwnersClubNorway, 
 
 ## Part 2. Public voices
 
-Party ties: not searched person by person. None was stated in the sources opened. TOCN says it has no political ties. No work email is given here: use the website contact pages.
+TOCN says it has no political ties. No work email is given here: use the website contact pages.
 
-### Positive (5)
+### Positive (4)
 
 | Name | Party or organisation | Role on that date | Rating | Date | Evidence in one sentence | URL(s) | X | Instagram | Facebook | Website | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Tesla Owners Club Norway | TOCN | Owners club | Positive | 2026-04-10 | The club says FSD can help people who feel unsafe in traffic and hopes Norwegian authorities will open for it soon. | https://tocn.no/2026/04/endelig-er-full-self-driving-supervised-tilgjengelig-i-europa/, https://x.com/TeslaClubNorway/status/2098554672285929476 | https://x.com/TeslaClubNorway | https://www.instagram.com/teslaklubben/ | https://www.facebook.com/TeslaOwnersClubNorway | https://tocn.no | It also published a critical look at Tesla's safety numbers (2026-10-29). |
-| Vigdis Asbjørnsen | TOCN | Club leader | Positive | 2026-04-10 | Wrote the club article that asks Norwegian authorities to open for FSD soon. This is the club line. | https://tocn.no/2026/04/endelig-er-full-self-driving-supervised-tilgjengelig-i-europa/ | none found | none found | none found | https://tocn.no | - |
-| Patrick Janson | fsd.patrickjanson.no | Runs an analysis site on Tesla and AI | Positive | 2026-11-10 | The report recommends that Norway allows FSD Supervised in a controlled way, with open and independent data and monthly supervision. | https://fsd.patrickjanson.no/ | none found | none found | none found | https://fsd.patrickjanson.no/ | The report has a section with the best arguments against. Byline says GrokBot (AI assisted). The page has a Tesla referral link. |
+| fsd.patrickjanson.no | the site itself | Analysis site on Tesla and AI | Positive | 2026-11-10 | The report recommends that Norway allows FSD Supervised in a controlled way, with open and independent data and monthly supervision. | https://fsd.patrickjanson.no/ | none found | none found | none found | https://fsd.patrickjanson.no/ | The report has a section with the best arguments against. Byline says GrokBot (AI assisted). The page has a Tesla referral link. |
 | TAD Norge | tadnorge.no | Tracking site and X account | Positive | 2026-12-22 | The X account told the government press office and the transport ministry to get moving. | https://x.com/TADNorge/status/2135427766317175128, https://tadnorge.no/ | https://x.com/TADNorge | none found | none found | https://tadnorge.no/ | Rests on one short X post that does not name TAD in the text. The website is factual and makes no call for approval, so read alone it would be Independent. |
-| Norwegian Nerd | none | X account, anonymous, creator of elonpulse.net | Positive | 2026-12-22 | Criticises Norway for braking on Tesla FSD after the EU yes and says the system improves safety. | https://x.com/ShipGeneration/status/2135430958513791398 | https://x.com/ShipGeneration | none found | none found | https://elonpulse.net | Real identity not looked for. |
+| Norwegian Nerd | none | X account, anonymous, creator of elonpulse.net | Positive | 2026-12-22 | Criticises Norway for braking on Tesla FSD after the EU yes and says the system improves safety. | https://x.com/ShipGeneration/status/2135430958513791398 | https://x.com/ShipGeneration | none found | none found | https://elonpulse.net | - |
 
-### Indirectly positive (5)
+### Indirectly positive (4)
 
 | Name | Party or organisation | Role on that date | Rating | Date | Evidence in one sentence | URL(s) | X | Instagram | Facebook | Website | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Ola Wølstad-Knudsen | TOCN | Deputy club leader | Indirectly positive | 2026-12-14 | Drove TAD in Denmark and was very pleased with how calm and smooth it was. The article calls approval a Christmas present. | https://tocn.no/2026/12/overraskende-myk-kjoring-med-tad-fsd/ | none found | none found | none found | https://tocn.no | Found the driver monitoring a bit too sensitive. |
 | Fred Magne Skillebæk | Elbil24 | Journalist | Indirectly positive | 2026-12-15 | Tested TAD in Denmark, was very impressed and gave it a thumbs up. | https://www.elbil24.no/nyheter/vi-har-testet-tesla-assisted-drive/85552912 | none found | none found | none found | https://www.elbil24.no | Tesla Denmark lent the car. No direct call for Norwegian approval. Stresses that it only assists. |
 | Trond Bie | ITavisen | Editor and main writer on FSD | Indirectly positive | 2026-12-22 | Answered a critic of self-driving cars that the technology makes bad drivers better and other drivers more comfortable. | https://x.com/trondbie/status/2135408796860387579 | https://x.com/trondbie | none found | none found | https://itavisen.no | Personal X account. General view, not a call to approve Tesla. The articles also report winter problems and warnings. |
 | Audun Wickstrand Iversen | DNB Asset Management (DNB Disruptive Opportunities) | Portfolio manager, author | Indirectly positive | 2026-10-28 and 2026-12-21 | The presentation says a Tesla test drive with driver supervision was smooth, and on X hints that buyers now choose life-saving technology. | https://x.com/IversAudun/status/2135030764676772127, https://kollektivtrafikk.no/app/uploads/2026/10/Audun-Wickstrand-Iversen.pdf | https://x.com/IversAudun | none found | none found | https://postkortfrafremtiden.no/ | The managed fund owns Tesla shares (Nettavisen 2026-07-22). Nothing on Norwegian approval found. Says Tesla is often too optimistic on time. |
 | Oda Berger Engelstad | Norges Trafikkskoleforbund | Driving teacher and adviser | Indirectly positive | 2026-12-21 | Is mostly positive to the new technology and describes a technology optimist view. | https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret | none found | none found | none found | https://www.ntsf.no | Sceptical about the monitoring role and worried about winter roads. Also in file 01. |
 
-### Independent (5)
+### Independent (4)
 
 | Name | Party or organisation | Role on that date | Rating | Date | Evidence in one sentence | URL(s) | X | Instagram | Facebook | Website | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | selvkjoring.no | Bjelke Solutions AS | News and guide site | Independent | 2026-12-22 | Explains the status in Norway with sources and treats all car makers alike. | https://selvkjoring.no/om, https://selvkjoring.no/guider/tesla-fsd-norge | https://x.com/selvkjoring | none found | none found | https://selvkjoring.no/ | - |
-| ITavisen | Pollination Publishing | News site with many FSD articles | Independent | 2026-12-14 to 2026-12-22 | Publishes both sides: winter warnings and accidents, and also articles on delay in Norway. | https://itavisen.no/2026/12/14/tesla-fsd-vinterfore-advarsel-ulykker/, https://itavisen.no/2026/10/30/tesla-fsd-norge-vegvesenet-norske-forhold-robin-laumb/ | https://x.com/ITavisen | none found | none found | https://itavisen.no | The second link is a signed reader opinion piece that asks for quick introduction with clear conditions. |
+| ITavisen | Pollination Publishing | News site with many FSD articles | Independent | 2026-12-14 to 2026-12-22 | Publishes both sides: winter warnings and accidents, and also articles on delay in Norway. | https://itavisen.no/2026/12/14/tesla-fsd-vinterfore-advarsel-ulykker/ | https://x.com/ITavisen | none found | none found | https://itavisen.no | - |
 | Stein Jarle Olsen | Tek.no | Test editor | Independent | 2026-04-17 | Was very impressed after five to six hours with FSD in the Netherlands, with three takeovers. | https://www.tek.no/nyheter/sniktitt/i/vrlde5/tesla-full-self-driving-supervised, https://www.tek.no/nyheter/nyhet/i/oEAgLa/hvor-blir-det-av-teslas-selvkjoerende-biler | none found | none found | none found | https://www.tek.no | Other way: in early 2026 called the change to subscription a declaration of bankruptcy from Musk. Tesla invited Tek.no to the test. |
-| Terje Førsund | TOCN | Deputy board member and writer | Independent | 2026-10-29 | Goes through Tesla's safety numbers and lists what they do not prove. | https://tocn.no/2026/10/fsd-og-sikkerhet-hva-teslas-egne-tall-viser-og-hvor-europa-star/ | none found | none found | none found | https://tocn.no | The club as a whole is Positive. |
 | Tom Staavi | Finans Norge | Communications director | Independent | 2026-07-29 | Says self-driving can make traffic safer but that liability must be solved. | https://www.motor.no/aktuelt/naf-er-bekymret-for-alvorlige-ulykker-med-selvkjorende-biler/361779 | none found | none found | none found | none found | General, not about Tesla. Also in file 01. |
 
 ### Indirectly negative (5)
 
 | Name | Party or organisation | Role on that date | Rating | Date | Evidence in one sentence | URL(s) | X | Instagram | Facebook | Website | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Geir Gråbein Nordby | Lyd & Bilde | Journalist | Indirectly negative | 2026-02-02 | A signed commentary criticises Tesla for selling a subscription to a system that is not approved here and doubts its safety numbers. | https://www.lydogbilde.no/nyheter/biler/tesla-fsd-du-betaler-for-en-fremtid-som-fortsatt-er-ulovlig/ | none found | none found | none found | https://www.lydogbilde.no | Calls the technology impressive and does not argue against approval. Borderline with Tesla but not FSD. |
+| Geir Gråbein Nordby | Lyd & Bilde | Journalist | Indirectly negative | 2026-02-02 | A signed commentary criticises Tesla for selling a subscription to a system that is not approved here and doubts its safety numbers. | https://www.lydogbilde.no/nyheter/biler/tesla-fsd-du-betaler-for-en-fremtid-som-fortsatt-er-ulovlig/ | none found | none found | none found | https://www.lydogbilde.no | Calls the technology impressive and does not argue against approval. |
 | Jan Harry Svendsen | NAF | Adviser | Indirectly negative | 2026-07-29 and 2026-12-15 | Says the technology is not finished and fears slower drivers. | https://www.tv2.no/broom/frykter-alvorlige-konsekvenser/19538735/, https://www.motor.no/aktuelt/naf-er-bekymret-for-alvorlige-ulykker-med-selvkjorende-biler/361779 | none found | none found | none found | https://www.naf.no | Does not ask Norway to refuse and expects approval. NAF line. Also in file 01. |
 | Anders Skavdal Havdal | MA Rusfri Trafikk | Secretary general | Indirectly negative | 2026-09-30 | Says a car should help the driver keep the speed limit and not break it. | https://www.marusfritrafikk.no/pressemeldinger/etsc-reagerer-pa-tesla-funksjon-som-kan-tillate-kjoring-over-fartsgrensen/ | none found | none found | none found | https://www.marusfritrafikk.no | Criticises one function, not the whole system. The margin was later cut from 50 to 10 percent. Also in file 01. |
-| European Transport Safety Council (ETSC) | ETSC, Brussels | European road safety organisation, not Norwegian | Indirectly negative | 2026-04-30 to 2026-12-15 | Asked the EU to pause the process and asked ministers not to recognise the approval before safety questions were answered. | https://etsc.eu/tesla-approval-pushes-europe-towards-a-road-safety-cliff-edge/, https://etsc.eu/etsc-statement-on-the-approval-of-tesla-assisted-driving-in-the-eu/ | none found | none found | none found | https://etsc.eu | Included as context. Norwegian members are Trygg Trafikk and MA. Borderline Negative. |
+| European Transport Safety Council (ETSC) | ETSC, Brussels | European road safety organisation, not Norwegian | Indirectly negative | 2026-04-30 to 2026-12-15 | On 2026-04-30 it asked the EU to pause, and the member states not to recognise the Dutch approval before an open debate and safety data from Dutch roads. After the EU yes on 2026-12-15 it asks for the safety data, crash reporting and independent investigations, and does not ask any country to refuse. | https://etsc.eu/tesla-approval-pushes-europe-towards-a-road-safety-cliff-edge/, https://etsc.eu/etsc-statement-on-the-approval-of-tesla-assisted-driving-in-the-eu/ | none found | none found | none found | https://etsc.eu | Included as context. Norwegian members are Trygg Trafikk and MA. |
 
 ### Negative (1)
 
@@ -153,7 +152,7 @@ Party ties: not searched person by person. None was stated in the sources opened
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Bård Morten Johansen | Trygg Trafikk | Head of road safety (fagsjef) | Negative | 2026-08-11 | Says it is far too early to allow this technology on Norwegian roads. | https://www.elbil24.no/nyheter/advarer-kan-bli-fatalt/84999682, https://kommunikasjon.ntb.no/pressemelding/19019164/selvkjorende-biler-er-vi-klar-for-a-slippe-rattet?lang=no | none found | none found | none found | https://www.tryggtrafikk.no | Other way: says it can save many lives. Trygg Trafikk line. Also in file 01. |
 
-### No public position found (7)
+### No public position found (6)
 
 | Name | Party or organisation | Role on that date | Rating | Date | Evidence in one sentence | URL(s) | X | Instagram | Facebook | Website | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -163,7 +162,6 @@ Party ties: not searched person by person. None was stated in the sources opened
 | Steinar André Danielsen | Elbil24 | Journalist | No public position found | 2026-08-11 | News coverage only, no own view found. | https://www.elbil24.no/nyheter/advarer-kan-bli-fatalt/84999682 | none found | none found | none found | https://www.elbil24.no | - |
 | Effekt | Effekt | YouTube car channel | No public position found | 2026-12-15 | Published a video on the EU vote. The video was not watched, so no stance is recorded. | https://www.youtube.com/watch?v=8rEe-TfrY6I | none found | https://www.instagram.com/effekt_norge/ | none found | https://www.effektnorge.no/ | Uses a Tesla referral link. |
 | Bjørn Nyland | Bjørn Nyland | YouTube EV reviewer | No public position found | 2026-12-23 | No statement on FSD in Norway found. | https://www.youtube.com/@bjornnyland | https://x.com/BjornNyland | none found | none found | https://www.youtube.com/@bjornnyland | - |
-| Christina Bu | Norsk elbilforening | Secretary general | No public position found | 2026-12-23 | No statement on FSD found. The association covers the case as neutral news. | https://elbil.no/tesla-fsd-godkjent-i-eu-hva-med-norge/ | none found | none found | none found | https://elbil.no | Also in file 01. |
 
 ### Handles to copy, voices on X
 
@@ -180,7 +178,7 @@ These are views on the company, its sales or Musk. They are not ratings on FSD.
 - Tek.no staff on Tek-podden, early 2026: Stein Jarle Olsen and Niklas Plikk criticise how Tesla sold FSD for years without delivering it. https://www.tek.no/nyheter/nyhet/i/oEAgLa/hvor-blir-det-av-teslas-selvkjoerende-biler
 - NRK1 showed the documentary "Kollisjonskurs - Elon Musk og Tesla-eksperimentet" on 2026-08-18. It is critical of Musk and Tesla on safety. It was not made by NRK: the director is Andreas Pichler and the original title is "Elon Musk Unveiled: The Tesla Experiment". It says nothing about Norwegian approval on its programme page. https://tv.nrk.no/program/KOID22007925
 - Audun Wickstrand Iversen comments mostly on Tesla shares. The fund owns Tesla. https://www.nettavisen.no/okonomi/dnb-forvalter-for-kveldens-tesla-tall-de-ma-trykke-pa-den-store-knappen/s/5-95-3161299
-- Tesla itself is the applicant, so it is not rated. Its Norwegian communications manager, Nora Wisløff Egenæs, confirmed the name change to Tesla Assistert kjøring. https://www.tek.no/nyheter/nyhet/i/vl9npm/tesla-vraker-full-selvkjoering-navnet
+- Tesla itself makes the system, so it is not rated here. Its Norwegian communications manager, Nora Wisløff Egenæs, confirmed the name change to Tesla Assistert kjøring. https://www.tek.no/nyheter/nyhet/i/vl9npm/tesla-vraker-full-selvkjoering-navnet
 
 ## Checked and left out
 

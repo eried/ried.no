@@ -1,3 +1,5 @@
+Working note from 23 December 2026. Only a few errors were corrected later. The files in data/ are right. No person has checked what rests only on NRK, E24, Aftenbladet, Dagbladet, ITavisen, Ruter, Rødt, eInnsyn or Vimeo (closed to programs), or what was said at Arendalsuka in August 2026 (automatic captions).
+
 # The Norwegian government and Tesla FSD
 
 Checked 2026-12-23. Period: January 2022 to today. FSD = Tesla FSD (Supervised) = Tesla Assisted Driving (TAD).
@@ -76,9 +78,9 @@ Dates come from the government's own register: <https://www.regjeringen.no/no/om
 | Fredrik Tiochta Sørlie | Arbeiderpartiet (Ap) | Political adviser, Ministry of Transport, since 2026-09-11 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | postmottak@sd.dep.no |
 | Abel Cecilie Knibe Kroglund | Arbeiderpartiet (Ap) | State secretary, Ministry of Transport, 2023-02-03 to 2026-11-16 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
 | Tom Kalsås | Arbeiderpartiet (Ap) | State secretary, Ministry of Transport, 2022-11-04 to 2026-01-09 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | [X](https://x.com/tomkalsaas) | not found | not found | not found |
-| Bent-Joacim Bentzen | Senterpartiet (Sp) | State secretary, Ministry of Transport, 2023-01-16 to 2025-02-04 (on leave 2024-08-26 to 2024-12-21), now Storting member for Nordland | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | bent-joacim.bentzen@stortinget.no |
+| Bent-Joacim Bentzen | Senterpartiet (Sp) | State secretary, Ministry of Transport, 2023-01-16 to 2025-02-04, now Storting member for Nordland | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | bent-joacim.bentzen@stortinget.no |
 | Stein Mathisen | Senterpartiet (Sp) | Acting state secretary, Ministry of Transport, 2024-09-02 to 2024-12-22 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
-| Johan Vasara | Arbeiderpartiet (Ap) | State secretary, Ministry of Transport, 2021-10-29 to 2023-02-03 (on leave 2022-03-01 to 2022-06-13) | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
+| Johan Vasara | Arbeiderpartiet (Ap) | State secretary, Ministry of Transport, 2021-10-29 to 2023-02-03 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
 | Odd Steinar Åfar Viseth | Arbeiderpartiet (Ap) | Acting state secretary, Ministry of Transport, 2022-03-01 to 2022-06-13 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
 | Jakob Bjelland | Senterpartiet (Sp) | State secretary, Ministry of Transport, 2022-01-03 to 2023-01-15 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
 | Mette Gundersen | Arbeiderpartiet (Ap) | State secretary, Ministry of Transport, 2021-10-14 to 2022-11-04 | No public position found | none | Searched by name. Nothing on record on Tesla FSD, self-driving cars or driver assistance. | none | not found | not found | not found | not found |
@@ -104,7 +106,7 @@ Ministry of Transport accounts: [X](https://x.com/samferdselsdep), [Facebook](ht
 - 2026-12-21: answer to Bård Hoksrud (FrP) on speed limit data in driver assistance. Neutral, not about Tesla. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=131721>
 - 2026-12-22: ITavisen says the ministry and the agency wait for final EU documents in mid January 2027. A joint approval for about 80,000 cars is possible. <https://itavisen.no/2026/12/22/tesla-fsd-tyskland-norge-strengere-krav/>
 
-Change over time: the general line is the same. In October the message was "wait, then follow EEA duties". After the EU vote it was "worried, wait for the formal text, then decide the process". The December statements found do not repeat a clear promise to follow the EU.
+Change over time: the general line is the same. The October answer said that Norway will relate to an EU approval in line with the EEA agreement. After the EU vote it was "worried, wait for the formal text, then decide the process". The December statements found say wait for the formal decision.
 
 ## Jon-Ivar Nygård, date by date
 
@@ -115,7 +117,7 @@ Change over time: the general line is the same. In October the message was "wait
 - 2023-12-08: second answer to Stokkebø. Norway is well placed. Worried about driver assistance that feels self-driving, because people can take it for full automation. Expects bigger safety gains only when the car, not the driver, is responsible. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=87315>
 - 2026-02-12: automation can improve safety but must come gradually, and cyber risk is real. <https://www.logistikkinside.no/autonome-lastebiler-autonomi-jon-ivar-nygard/samferdselsministeren-advarer-om-sarbarhet-i-autonom-transport/1211482>
 - 2026-03-24: speech at ITS-dagen. 119 test permits in eight years, technology slower than promised, safety first, and the government is a technology optimist. <https://www.regjeringen.no/no/aktuelt/tale-pa-its-dagen-2026/id3154276/>
-- 2026-04-10: called the Stavanger bus without a driver behind the wheel exciting. <https://www.nrk.no/rogaland/historisk_-kolumbus-kjorer-uten-sjafor-pa-bussen-i-stavanger-1.17841909>
+- 2026-04-10: had a ride in a self-driving bus on the programme at Autopia Expo in Stavanger. <https://www.regjeringen.no/no/aktuelt/samferdselsministeren-besoker-stavanger/id3155876/>
 - 2026-05-29: big ambitions, but a safety driver is needed until safety is documented. <https://www.abcnyheter.no/nyheter/krasjet-i-sverige-far-kjore-uten-forer-i-norge/1556203>
 - 2026-06-22: answer to Guri Melby (V). Works for Norway to sign the EU declaration on cross-border testing of automated vehicles. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=125598>
 
@@ -126,7 +128,7 @@ Nygård was the only other transport minister since January 2022.
 FSD is driver assistance (Level 2). It needs vehicle approval, not a permit under the testing law. The law below covers self-driving vehicles.
 
 - 2018-01-01: the law on testing self-driving vehicles took effect (law of 2017-12-15 no. 112). <https://www.regjeringen.no/no/dokumenter/prop.-152-l-20162017/id2556972/>
-- 2022-11-29: the Storting passed four requests (71 to 74) for more advanced testing. H, FrP, SV and V were behind the majority. Ap and Sp were against. Debate link above.
+- 2022-11-29: the Storting passed four requests (71 to 74) for more advanced testing. Requests 71 to 73 passed with all votes, also from Ap and Sp. Request 74 passed 53 to 46, with Ap and Sp against. Debate link above.
 - 2024-03-22: the transport plan NTP 2025-2036 (Meld. St. 14) makes new technology a priority. The English summary has nothing on Tesla FSD. <https://www.regjeringen.no/contentassets/aaee20cf5a9e468ea97fd51638c42407/en-gb/pdfs/stm202320240014000engpdfs.pdf>
 - 2025-10-15: budget text for 2026. No need for short-term changes to the testing rules. The ministry sees requests 71 to 74 as followed up. A new ITS law was planned for 2026. <https://www.regjeringen.no/contentassets/2eaad89d75a84555b16981e2943b3278/no/pdfs/prp202520260001_sddddpdfs.pdf>
 - 2026-06-29: ITS law sent on hearing, with a bill now planned during 2027. That is later than the first plan. It covers digital transport services, not FSD approval. <https://www.regjeringen.no/no/aktuelt/nytt-lovforslag-vil-gi-et-loft-for-digitale-transporttjenester-i-norge/id3167895/>
@@ -151,7 +153,6 @@ These do not affect any rating.
 - Stoltenberg, 2025-02-12: will not ask the oil fund to act against single companies. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100469>
 - Trygve Slagsvold Vedum (Sp), finance minister, 2023-12-15: same line on the oil fund and Tesla. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=87406>
 - Nygård, 2025-02-07: explained why a Cybertruck could be approved in Norway. <https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=100297>
-- Nygård, 2026-04-17: drives a Tesla Model 3 and praises Tesla's electric car technology. <https://www.tv2.no/broom/derfor-velger-ap-toppen-tesla/18757513/>
 
 ## Where sources differ
 
