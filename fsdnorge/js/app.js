@@ -168,24 +168,50 @@ function block(title, text, items, wide) {
 }
 
 const TIMELINE = [
-  ['2025-03-18', 'Statens vegvesen lets Tesla test one car in Norway, with trained staff only.', 'https://elbil.no/tesla-far-lov-til-a-teste-selvkjoring-i-norge/'],
-  ['2025-11-12', 'Ford BlueCruise gets approval in Norway: hands off on selected motorways.', 'https://www.motor.no/aktuelt/ford-forst-i-norge-na-er-det-lov-a-kjore-uten-a-holde-i-rattet/335664'],
-  ['2026-04-10', 'The Netherlands is first in Europe to approve Tesla FSD.', 'https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands'],
-  ['2026-04-20', 'Statens vegvesen says the name must change before approval in Norway.', 'https://www.tek.no/nyheter/nyhet/i/pB1l76/statens-vegvesen-tesla-maa-endre-navn-paa-full-selvkjoering-i-norge'],
-  ['2026-10-08', 'KrF asks the minister if Norway would recognise it nationally, like Denmark.', 'https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642'],
-  ['2026-10-13', 'Tesla drops the FSD name in Norway. It is now Tesla Assisted Driving.', 'https://www.tek.no/nyheter/nyhet/i/vl9npm/tesla-vraker-full-selvkjoering-navnet'],
-  ['2026-10-16', 'The minister answers: wait for the EU, then follow an EU approval under the EEA agreement.', 'https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642'],
-  ['2026-10-30', 'Statens vegvesen rules out early approval and customer demos.', 'https://itavisen.no/2026/10/30/tesla-fsd-vegvesenet-oppdatering-oktober-2026/'],
-  ['2026-12-15', 'The EU committee votes yes: 22 for, 0 against. Norway has no vote.', 'https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en'],
-  ['2026-12-19', 'KrF asks Norway to follow the EU and approve it.', 'https://www.adressa.no/nyheter/innenriks/i/AR3J25/krf-politiker-ber-norge-foelge-eu-og-godkjenne-teslas-selvkjoering'],
-  ['2026-12-21', 'The minister is worried, and waits for the formal EU decision.', 'https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret'],
-  ['Jan 2027', 'EU documents expected. Then Statens vegvesen talks to the ministry, then to Tesla. No date for Norway.', 'https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/']
+  ['2020-10-20', 'USA: a small group of drivers gets the first version.', 'https://thedriven.io/2020/10/22/tesla-begins-roll-out-of-full-self-driving-to-small-group-of-testers/', 'world'],
+  ['2021-09-15', 'Canada: Tesla starts testing on Canadian roads.', 'https://electrek.co/2021/09/15/tesla-starts-testing-full-self-driving-beta-software-canadian-roads/', 'world'],
+  ['2022-03', 'Canada: the first owners get it.', 'https://www.notateslaapp.com/news/734/tesla-fsd-beta-officially-rolls-out-in-canada-with-beta-10111', 'world'],
+  ['2022-11-24', 'USA and Canada: open to everyone who has bought it.', 'https://electrek.co/2022/11/24/tesla-full-self-driving-beta-available-all-owners-north-america/', 'world'],
+  ['2025-02-11', 'Mexico: owners get it, the first in Latin America.', 'https://thedriven.io/2025/02/13/tesla-offers-full-self-driving-outside-us-and-canada-for-first-time/', 'world'],
+  ['2025-03-18', 'Statens vegvesen lets Tesla test one car in Norway, with trained staff only.', 'https://elbil.no/tesla-far-lov-til-a-teste-selvkjoring-i-norge/', 'no'],
+  ['2025-09-18', 'Australia and New Zealand: open to customers, the first countries that drive on the left.', 'https://thedriven.io/2025/09/18/tesla-officially-launches-fsd-in-australia-potentially-changing-transport-sector-forever/', 'world'],
+  ['2025-11-12', 'Ford BlueCruise gets approval in Norway: hands off on selected motorways.', 'https://www.motor.no/aktuelt/ford-forst-i-norge-na-er-det-lov-a-kjore-uten-a-holde-i-rattet/335664', 'no'],
+  ['2025-11-23', 'South Korea: the first owners get it.', 'https://teslanorth.com/2025/11/23/teslas-fsd-just-went-live-in-its-7th-country', 'world'],
+  ['2026-04-10', 'The Netherlands is first in Europe to approve Tesla FSD.', 'https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands', 'eu'],
+  ['2026-04-20', 'Statens vegvesen says the name must change before approval in Norway.', 'https://www.tek.no/nyheter/nyhet/i/pB1l76/statens-vegvesen-tesla-maa-endre-navn-paa-full-selvkjoering-i-norge', 'no'],
+  ['2026-05-20', 'Lithuania accepts it. Estonia follows on 29 May.', 'https://tadnorge.no/en/', 'eu'],
+  ['2026-05-21', 'China: Tesla says it is available. For whom is unclear, and full approval was still missing in early December.', ['https://thenextweb.com/news/tesla-fsd-china-launch-years-delayed', 'https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/'], 'world'],
+  ['2026-05-29', 'Canada: three drivers have crossed the country, 6,051 km, and report that they never had to take over.', 'https://evwire.com/p/tesla-fsd-supervised-completes-first-coast-to-coast-drive-across-canada', 'world'],
+  ['2026-06-09', 'Denmark accepts it. Belgium follows on 10 June.', 'https://tadnorge.no/en/', 'eu'],
+  ['2026-09-07', 'Slovenia accepts it. Czechia follows on 21 September and Croatia on 29 September.', 'https://tadnorge.no/en/', 'eu'],
+  ['2026-10-08', 'KrF asks the minister if Norway would recognise it nationally, like Denmark.', 'https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642', 'no'],
+  ['2026-10-13', 'Tesla drops the FSD name in Norway. It is now Tesla Assisted Driving.', 'https://www.tek.no/nyheter/nyhet/i/vl9npm/tesla-vraker-full-selvkjoering-navnet', 'no'],
+  ['2026-10-16', 'The minister answers: wait for the EU, then follow an EU approval under the EEA agreement.', 'https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=127642', 'no'],
+  ['2026-10-16', 'Slovakia accepts it. Latvia follows on 26 October.', 'https://tadnorge.no/en/', 'eu'],
+  ['2026-10-30', 'Statens vegvesen rules out early approval and customer demos.', 'https://itavisen.no/2026/10/30/tesla-fsd-vegvesenet-oppdatering-oktober-2026/', 'no'],
+  ['2026-11-10', 'Finland accepts it. Italy follows on 19 November.', 'https://tadnorge.no/en/', 'eu'],
+  ['2026-12-11', 'Latin America: Tesla says Chile, Colombia, Uruguay and Argentina are next.', 'https://teslanorth.com/2026/12/12/tesla-fsd-supervised-south-america-four-countries/', 'world'],
+  ['2026-12-15', 'The EU committee votes yes: 22 for, 0 against. Norway has no vote.', 'https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1/consult?lang=en', 'eu'],
+  ['2026-12-17', 'Chile: open to customers, the first in South America. No approval from an authority was found.', 'https://tecnautas.cl/2026/12/18/tesla-lanza-en-chile-full-self-driving-supervisado-su-sistema-de-asistencia-a-la-conduccion-mas-avanzado/', 'world'],
+  ['2026-12-19', 'KrF asks Norway to follow the EU and approve it.', 'https://www.adressa.no/nyheter/innenriks/i/AR3J25/krf-politiker-ber-norge-foelge-eu-og-godkjenne-teslas-selvkjoering', 'no'],
+  ['2026-12-21', 'The minister is worried, and waits for the formal EU decision.', 'https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret', 'no'],
+  ['2026-12-21', 'Switzerland: the road office confirms an approval, by press reports.', 'https://evxl.co/2026/12/21/switzerland-tesla-assisted-driving-chf-99-ahead-of-eu/', 'eu'],
+  ['2026-12-22', 'Germany accepts it, as EU country number 13.', 'https://itavisen.no/2026/12/22/tesla-fsd-tyskland-norge-strengere-krav/', 'eu'],
+  ['Jan 2027', 'EU documents expected. Then Statens vegvesen talks to the ministry, then to Tesla. No date for Norway.', 'https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/', 'no']
 ];
 const COUNTRIES = [['Netherlands', '2026-04-10'], ['Lithuania', '2026-05-20'], ['Estonia', '2026-05-29'], ['Denmark', '2026-06-09'], ['Belgium', '2026-06-10'], ['Slovenia', '2026-09-07'], ['Czechia', '2026-09-21'], ['Croatia', '2026-09-29'], ['Slovakia', '2026-10-16'], ['Latvia', '2026-10-26'], ['Finland', '2026-11-10'], ['Italy', '2026-11-19'], ['Germany', '2026-12-22']];
 
 const days = Math.ceil((new Date('2027-09-13T00:00:00+02:00') - Date.now()) / 864e5);
 if (days > 0) $('#days').textContent = `${plural(days, 'day')} left. `;
-$('#timeline').append(...TIMELINE.map(([d, t, u]) => el('li', {}, el('time', {}, nice(d)), el('span', {}, t + ' ', el('a', { href: u, rel: 'noopener', class: 'small' }, host(u))))));
+$('#timeline').append(...TIMELINE.map(([d, t, u, r]) => el('li', { 'data-r': r }, el('time', {}, nice(d)), el('span', {}, t + ' ', ...[].concat(u).flatMap(x => [el('a', { href: x, rel: 'noopener', class: 'small' }, host(x)), ' '])))));
+$('#regions').append(...[['', 'All'], ['no', 'Norway'], ['eu', 'Europe'], ['world', 'Rest of the world']].map(([r, t]) => {
+  const b = el('button', { class: r ? 'btn' : 'btn on', type: 'button', 'aria-pressed': String(!r) }, t);
+  b.onclick = () => {
+    $('#regions').querySelectorAll('button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    $('#timeline').querySelectorAll('li').forEach(x => { x.hidden = !!r && x.dataset.r !== r; });
+  };
+  return b;
+}));
 $('#countries').append(el('tr', {}, el('th', {}, 'Country'), el('th', {}, 'Since'), el('th', {}, 'Country'), el('th', {}, 'Since')),
   ...COUNTRIES.slice(0, 7).map((c, i) => el('tr', {}, [...c, ...(COUNTRIES[i + 7] || ['', ''])].map(t => el('td', {}, nice(t))))));
 
