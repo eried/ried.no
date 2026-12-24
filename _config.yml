@@ -32,3 +32,6 @@ exclude:
   - Gemfile.lock
   - README.md
   - vendor
+  - fsdnorge/README.md
+  - fsdnorge/research
+  - fsdnorge/tools
